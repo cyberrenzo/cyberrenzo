@@ -7,7 +7,7 @@ four score and probably scones and some more, someone asked me what's exactly th
 
   What's going on!
   
-  You can call me a Lorenzo and I'm a multi-year professional within Cyber Security.  
+  You can call me Lorenzo and I'm a Cyber Security professional.
   
   With 8+ years of experience ranging from securing **MFA**, **Data Loss Prevention** investigations, **SOC** threat hunting/Blue Teaming and **third party supply chain risk management**.  There's also a bevy of other skills that I've gained that I'll be sure to include below.
   
