@@ -19,7 +19,7 @@ Feel free to reach out to me at anytime or ask any question! Thanks again!
 - CISSP, CCSP, Sec+
 
 ***Connect With Me!***
-[LinkedIn](https://www.linkedin.com/in/itlorenzojones/)
+- [LinkedIn](https://www.linkedin.com/in/itlorenzojones/)
 
 <!--
 **cyberrenzo/cyberrenzo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
